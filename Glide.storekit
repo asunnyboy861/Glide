@@ -1,0 +1,29 @@
+{
+  "identifier" : "F5A2C8E1-7B3D-4E6F-9A1C-2D5E8F0B4A7C",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "D1E3F5A7-B2C4-6E8D-0A1B-3C5E7F9A1B3D",
+      "localizations" : [
+        {
+          "description" : "Unlock unlimited habits and premium features.",
+          "displayName" : "Glide Plus Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.zzoutuo.Glide.pro",
+      "referenceName" : "Glide Plus Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "United States",
+    "_storeKitErrorsEnabled" : false
+  },
+  "subscriptionGroups" : [],
+  "version" : 1
+}
