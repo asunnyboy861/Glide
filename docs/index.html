@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glide — Habit Tracker Without the Streak Trap</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(180deg, #f5f7fa 0%, #ffffff 100%);
+            color: #1d1d1f;
+            line-height: 1.5;
+            min-height: 100vh;
+        }
+        .hero {
+            text-align: center;
+            padding: 80px 20px 60px;
+            background: linear-gradient(135deg, #007AFF 0%, #5AC8FA 100%);
+            color: white;
+        }
+        .hero-icon {
+            font-size: 72px;
+            margin-bottom: 16px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -1px;
+        }
+        .hero p {
+            font-size: 20px;
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .cta-button {
+            display: inline-block;
+            margin-top: 32px;
+            padding: 16px 40px;
+            background: white;
+            color: #007AFF;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .cta-button:hover { transform: translateY(-2px); }
+        .cta-coming-soon {
+            display: inline-block;
+            margin-top: 32px;
+            padding: 16px 40px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 600;
+            border: 2px solid rgba(255,255,255,0.4);
+        }
+        .features {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 80px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        .feature {
+            text-align: center;
+            padding: 32px 20px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+        .feature h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .feature p {
+            font-size: 16px;
+            color: #6e6e73;
+        }
+        .pricing {
+            text-align: center;
+            padding: 60px 20px 80px;
+            background: #f5f7fa;
+        }
+        .pricing h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+        .pricing-card {
+            display: inline-block;
+            padding: 40px 60px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            margin-top: 24px;
+        }
+        .price {
+            font-size: 56px;
+            font-weight: 800;
+            color: #007AFF;
+        }
+        .price-period {
+            font-size: 18px;
+            color: #6e6e73;
+        }
+        .price-note {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #007AFF;
+            font-weight: 600;
+        }
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #1d1d1f;
+            color: #8e8e93;
+        }
+        .footer a {
+            color: #5AC8FA;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 36px; }
+            .hero p { font-size: 18px; }
+            .price { font-size: 42px; }
+            .pricing-card { padding: 32px 24px; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-icon">🍃</div>
+        <h1>Glide</h1>
+        <p>Build habits without the streak trap. Momentum over perfection — miss a day, bounce back stronger.</p>
+        <div id="app-store-button"></div>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <div class="feature-icon">✅</div>
+            <h3>One-Tap Check-In</h3>
+            <p>Tap any habit to mark it done. Long press for 0–5 intensity. Partial credit counts — every effort moves you forward.</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">📊</div>
+            <h3>Momentum Grid</h3>
+            <p>16 weeks of history at a glance. A 28-day weighted score rewards consistency and forgives slip-ups.</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">🙏</div>
+            <h3>Forgiveness Built In</h3>
+            <p>Yesterday is gone. Today is a fresh start. Backfill missed habits with no shame, no broken streaks.</p>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <h2>One-time Purchase. Lifetime Access.</h2>
+        <p style="font-size: 18px; color: #6e6e73;">No subscription. No renewal. Yours forever.</p>
+        <div class="pricing-card">
+            <div class="price">$2.99</div>
+            <div class="price-period">one-time payment</div>
+            <div class="price-note">Unlimited habits, export, biometric lock & more</div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Glide. All rights reserved.</p>
+        <p style="margin-top: 12px;">
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Use</a>
+        </p>
+    </footer>
+
+    <script>
+        (function() {
+            var APP_STORE_ID = 'APP_STORE_ID_PLACEHOLDER';
+            var buttonContainer = document.getElementById('app-store-button');
+            if (APP_STORE_ID && APP_STORE_ID !== 'APP_STORE_ID_PLACEHOLDER' && APP_STORE_ID.length > 0) {
+                var link = document.createElement('a');
+                link.href = 'https://apps.apple.com/us/app/id' + APP_STORE_ID;
+                link.className = 'cta-button';
+                link.innerHTML = '🍎 Download on the App Store';
+                buttonContainer.appendChild(link);
+            } else {
+                var span = document.createElement('span');
+                span.className = 'cta-coming-soon';
+                span.innerHTML = 'Coming Soon to the App Store';
+                buttonContainer.appendChild(span);
+            }
+        })();
+    </script>
+</body>
+</html>

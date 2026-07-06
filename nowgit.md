@@ -10,16 +10,16 @@
 | **Visibility** | Public |
 | **Primary Language** | Swift |
 | **Default Branch** | main |
-| **GitHub Pages** | ⏳ Pending (will be enabled from `/docs` folder in PHASE 7) |
+| **GitHub Pages** | ✅ Active (deployed from `/docs` folder) |
 
-## Policy Pages (To Be Deployed from Main Repository /docs)
+## Policy Pages (Deployed from Main Repository /docs)
 
 | Page | URL | Status |
 |------|-----|--------|
-| Landing Page | https://asunnyboy861.github.io/Glide/ | ⏳ Pending |
-| Support | https://asunnyboy861.github.io/Glide/support.html | ⏳ Pending |
-| Privacy Policy | https://asunnyboy861.github.io/Glide/privacy.html | ⏳ Pending |
-| Terms of Use | https://asunnyboy861.github.io/Glide/terms.html | ⏳ Pending |
+| Landing Page | https://asunnyboy861.github.io/Glide/ | ✅ Active |
+| Support | https://asunnyboy861.github.io/Glide/support.html | ✅ Active |
+| Privacy Policy | https://asunnyboy861.github.io/Glide/privacy.html | ✅ Active |
+| Terms of Use | https://asunnyboy861.github.io/Glide/terms.html | ✅ Active |
 
 ## Repository Structure
 
